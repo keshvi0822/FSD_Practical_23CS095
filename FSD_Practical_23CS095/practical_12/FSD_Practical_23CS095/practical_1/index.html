@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-Time Voting System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="poll-container">
+            <h1>Programming Language Poll</h1>
+            <p class="poll-question">What's your favorite programming language?</p>
+            
+            <div class="voting-section">
+                <h3>Cast Your Vote:</h3>
+                <div class="vote-buttons">
+                    <button class="vote-btn" onclick="vote('javascript')" data-language="javascript">
+                        JavaScript
+                    </button>
+                    <button class="vote-btn" onclick="vote('python')" data-language="python">
+                        Python
+                    </button>
+                    <button class="vote-btn" onclick="vote('java')" data-language="java">
+                        Java
+                    </button>
+                    <button class="vote-btn" onclick="vote('csharp')" data-language="csharp">
+                        C#
+                    </button>
+                    <button class="vote-btn" onclick="vote('cpp')" data-language="cpp">
+                        C++
+                    </button>
+                </div>
+            </div>
+
+            <div class="results-section">
+                <h3>Live Results:</h3>
+                <div class="results-container">
+                    <div class="result-item">
+                        <div class="language-info">
+                            <span class="language-name">JavaScript</span>
+                        </div>
+                        <div class="vote-info">
+                            <span class="vote-count" id="javascript-count">0</span>
+                            <span class="vote-text">votes</span>
+                        </div>
+                        <div class="vote-bar">
+                            <div class="vote-progress" id="javascript-bar"></div>
+                        </div>
+                    </div>
+
+                    <div class="result-item">
+                        <div class="language-info">
+                            <span class="language-name">Python</span>
+                        </div>
+                        <div class="vote-info">
+                            <span class="vote-count" id="python-count">0</span>
+                            <span class="vote-text">votes</span>
+                        </div>
+                        <div class="vote-bar">
+                            <div class="vote-progress" id="python-bar"></div>
+                        </div>
+                    </div>
+
+                    <div class="result-item">
+                        <div class="language-info">
+                            <span class="language-name">Java</span>
+                        </div>
+                        <div class="vote-info">
+                            <span class="vote-count" id="java-count">0</span>
+                            <span class="vote-text">votes</span>
+                        </div>
+                        <div class="vote-bar">
+                            <div class="vote-progress" id="java-bar"></div>
+                        </div>
+                    </div>
+
+                    <div class="result-item">
+                        <div class="language-info">
+                            <span class="language-name">C#</span>
+                        </div>
+                        <div class="vote-info">
+                            <span class="vote-count" id="csharp-count">0</span>
+                            <span class="vote-text">votes</span>
+                        </div>
+                        <div class="vote-bar">
+                            <div class="vote-progress" id="csharp-bar"></div>
+                        </div>
+                    </div>
+
+                    <div class="result-item">
+                        <div class="language-info">
+                            <span class="language-name">C++</span>
+                        </div>
+                        <div class="vote-info">
+                            <span class="vote-count" id="cpp-count">0</span>
+                            <span class="vote-text">votes</span>
+                        </div>
+                        <div class="vote-bar">
+                            <div class="vote-progress" id="cpp-bar"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="status-section">
+                <p class="status-text">Live voting in progress...</p>
+                <p class="update-text">Results update automatically every 2 seconds</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

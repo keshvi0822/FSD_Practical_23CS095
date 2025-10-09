@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %> - Express App</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <div class="header">
+        <div class="container">
+            <h1>Express App Template</h1>
+        </div>
+    </div>
+    
+    <div class="container">
+        <div class="card">
+            <h2><%= title %></h2>
+            <p class="greeting">Welcome back, <%= user.name %>!</p>
+            
+            <p>This is your dashboard home page. This template serves as the foundation for your future web applications.</p>
+            
+            <div class="features">
+                <h3>Template Features:</h3>
+                <ul>
+                    <li>Express.js server with middleware</li>
+                    <li>Modular routing system</li>
+                    <li>EJS template engine</li>
+                    <li>Static file serving</li>
+                    <li>Error handling</li>
+                    <li>Ready for database integration</li>
+                </ul>
+            </div>
+            
+            <div class="nav-links">
+                <a href="/" class="btn">← Back to Home</a>
+                <a href="/api/status" class="btn">API Status</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
